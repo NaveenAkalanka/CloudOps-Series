@@ -1,0 +1,25 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*.auto.tfvars
+backend.hcl
+
+# Secrets and keys
+*.pem
+*.key
+.env
+.env.*
+
+# Ansible
+*.retry
+.ansible/
+
+# Python
+__pycache__/
+.venv/
