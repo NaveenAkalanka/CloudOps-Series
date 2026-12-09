@@ -1,0 +1,1 @@
+bucket = "cloudops-series-tfstate-<ACCOUNT_ID>"
