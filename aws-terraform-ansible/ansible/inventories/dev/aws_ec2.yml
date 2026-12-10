@@ -1,0 +1,13 @@
+---
+plugin: amazon.aws.aws_ec2
+regions:
+  - ap-southeast-2
+filters:
+  tag:Project: cloudops-series
+  tag:Environment: dev
+  instance-state-name: running
+hostnames:
+  - ip-address
+keyed_groups:
+  - key: ec2_tags.Role
+    prefix: role
