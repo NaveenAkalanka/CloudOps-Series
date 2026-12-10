@@ -1,0 +1,12 @@
+---
+- name: Copy app source
+  ansible.builtin.import_tasks: source.yml
+
+- name: Build app image
+  ansible.builtin.import_tasks: image.yml
+
+- name: Run app container
+  ansible.builtin.import_tasks: container.yml
+
+- name: Check app health
+  ansible.builtin.import_tasks: healthcheck.yml

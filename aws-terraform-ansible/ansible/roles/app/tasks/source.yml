@@ -1,0 +1,8 @@
+---
+- name: Copy app source to the server
+  ansible.builtin.copy:
+    src: "{{ app_src }}"
+    dest: "{{ app_dir }}/"
+    mode: "0644"
+    directory_mode: "0755"
+  register: app_source

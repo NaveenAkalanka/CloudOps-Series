@@ -1,0 +1,9 @@
+---
+app_name: pulse
+app_src: "{{ playbook_dir }}/../../app/"
+app_dir: /opt/pulse
+app_host_port: 80
+app_container_port: 8000
+app_memory_limit: 256m
+app_env: dev
+app_version: "0.1.0"

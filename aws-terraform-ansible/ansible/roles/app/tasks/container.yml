@@ -1,0 +1,13 @@
+---
+- name: Run the app container
+  community.docker.docker_container:
+    name: "{{ app_name }}"
+    image: "{{ app_name }}:{{ app_version }}"
+    state: started
+    restart_policy: unless-stopped
+    published_ports:
+      - "{{ app_host_port }}:{{ app_container_port }}"
+    env:
+      APP_ENV: "{{ app_env }}"
+      APP_VERSION: "{{ app_version }}"
+    memory: "{{ app_memory_limit }}"

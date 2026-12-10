@@ -1,0 +1,9 @@
+---
+- name: Wait until the app is healthy
+  ansible.builtin.uri:
+    url: "http://127.0.0.1:{{ app_host_port }}/healthz"
+    status_code: 200
+  register: health
+  retries: 10
+  delay: 3
+  until: health.status == 200

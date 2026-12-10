@@ -1,0 +1,7 @@
+---
+- name: Install packages Docker and Ansible need
+  ansible.builtin.apt:
+    name: [ca-certificates, curl, python3-requests]
+    state: present
+    update_cache: true
+    cache_valid_time: 3600
